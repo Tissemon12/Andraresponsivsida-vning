@@ -1,0 +1,257 @@
+/* Styling för hela bodyn oavsett skärmstorlek. Gör så att element kan gå hela vägen ut till kanten */
+body{
+    margin:0px;
+}
+
+/* Styling för baren högst upp på skrämen där all navigering finns. Placerar alla element rätt,
+ger rätt padding och margin och sist ger den lite skugga */
+#navdiv{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0% 4% 0% 4%;
+    box-shadow:0px 5px lightgray;
+    margin-bottom:5px;
+}
+
+/* Styling för logan och titeln som finns i navigeringsbaren. Ser till att logan och titeln
+hamnar bredvid varandra. Försvinner när skärmen blir mindre än 480 px */
+#logoandtitle{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Styling på själva titeln som finns i navigeringsbaren. ser till att de placeras snyggt och
+i en column över varandra */
+#title{
+    display:flex;
+    flex-flow:column wrap;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Styling på diven som innehåller navigerrings knapparna (bilderna) */
+#menudiv{
+    display:flex;
+    flex-flow:row nowrap;
+    justify-content:center;
+    height:114px;
+}
+
+/* Styling på själva navigerings knapparna (bildena) */
+a{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:4rem;
+}
+
+/* Styling som gör att om musen är på navigering knapparna (bilderna) så ska deras backgrundsfärg
+ändras till aqua */
+a:hover{
+    background-color:aqua;
+}
+
+/* Styling på den stora delen av titeln (responsiv). Gäller endast på titeln i navigeringsbaren */
+h1{
+    margin:-4px 0px -4px 0px;
+    font-size:6vw;
+}
+
+/* Styling på den lila delen av titeln (web design). Gäller endast på titeln i navigeringsbaren */
+h2{
+    margin:2px 0px 2px 0px;
+    letter-spacing:1.2vw;
+    font-size:4vw;
+}
+
+/* Styling för den logan som ska komma fram när skärmen är mindre än 480 px (den minsta) */
+#movedlogo{
+    display:none;
+}
+
+/* Styling på all diven som innehåller allting annat och finns under navigerinsbaren */
+#maininfo{
+    background-color:rgb(50, 84, 54);
+    display:flex;
+    flex-flow:column wrap;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Styling av diven som innehåller bilden och titeln i maininfo diven när skärmen är mindre än
+480 px (den minsta) */
+#newmaininfotitlediv{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-flow:row nowrap;
+    margin-top:3rem;
+}
+
+/* Styling på diven som vanligtvis innehåller titeln i maininfo diven (ingen loga) */
+#maininfotitlediv{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-flow:column nowrap;
+}
+
+/* Styling på den stora delen av titeln (responsiv) i maininfo diven */
+#maininfotitle1{
+    font-size:11vw;
+    color:rgb(120, 240, 120);
+}
+
+/* Styling på den lilla delen av titeln (web design) i maininfo diven */
+#maininfotitle2{
+    font-size:8vw;
+    letter-spacing:1.8vw;
+    color:white;
+    margin-bottom:1rem;
+}
+
+/* Styling på texten som finns under titeln i maininfo diven */
+#maininfotext{
+    text-align:center;
+    background-color:orange;
+    color:white;
+    margin-top:1rem;
+    padding:1.4rem;
+    width:70%;
+    margin-bottom:4rem;
+}
+
+/* Styling på diven som finns under texten i maininfo diven */
+#bottomdiv{
+    display:flex;
+    flex-flow:column wrap;
+    justify-content:center;
+    align-items:center;
+    padding:1.5em 28% 1.5em 28%;
+    background-color:white;
+    margin:0px;
+}
+
+/* Styling på titeln (responsiv) som finns i diven bottomdiv */
+#bottomdivtitle{
+    font-size:2rem;
+}
+
+/* Styling på texten som finns i diven bottomdiv */
+#bottomdivtext{
+    text-align:center;
+    margin:0px;
+    font-size:10px;
+}
+
+/* Styling på diven som kommer under bottomdiv och kommer fram om skärmen är mindre än 720 px */
+#extra{
+    display:none;
+}
+
+/* Styling på de divarna som finns i extra diven och är stylade så att de blir cirklar */
+.circle{
+    height:3rem;
+    width:3rem;
+    border-radius:50%;
+}
+
+/* Styling på den första circle diven från vänster */
+#orange{
+    background-color:orange;
+}
+
+/* Styling på den andra circle diven från vänster */
+#darkgreen{
+    background-color:rgb(50, 84, 54);
+}
+
+/* Styling av den tredje circle diven från vänster */
+#white{
+    background-color:white;
+}
+
+/* Styling av den fjärde circle diven från vänster */
+#cyan{
+    background-color:aqua;
+}
+
+/* Styling på diven som kommer under cirklarna som kommer fram om skärmen är mindre än 720 px
+och försvinner igen om skärmen blir mindre än 480 px */
+#extratext{
+    display:none;
+    width:60%;
+}
+
+/* Styling på linjen som avgränsar cirklarna och texten under från varandra. Finns i diven extratext */
+hr{
+    margin:auto;
+}
+
+
+/* Styling på texten som finns allra längst ner på skärmen. Finns i diven extratext */
+#lasttext{
+    color:white;
+    font-size:10px;
+    text-align:center;
+}
+
+/* Styling som sker när skärmen är mindre än 720 px */
+@media screen and (max-width: 720px){
+    #navdiv{
+        justify-content:space-around;
+    }
+
+    #extra{
+        display:flex;
+        flex-flow:row nowrap;
+        justify-content:space-between;
+        align-items:center;
+        margin-top:2rem;
+        width:50%;
+    }
+
+    #extratext{
+        display:flex;
+        flex-flow:column wrap;
+    }
+
+    hr{
+        margin:6px 0px 2px 0px;
+    }
+
+    #lasttext{
+        margin:4px 0px 4rem 0px;
+    }
+}
+
+
+/* Styling som sker om skärmen är mindre än 480 px */
+@media screen and (max-width: 480px){
+    #logoandtitle{
+        display:none;
+    }
+
+    #menudiv{
+        justify-content:space-evenly;
+        width:100%;
+    }
+
+    #movedlogo{
+        display:initial;
+    }
+
+    #bottomtextdiv{
+        display:none;
+    }
+
+    #extratext{
+        display:none;
+    }
+
+    #extra{
+        margin-bottom:2rem;
+    }
+}
